@@ -1,0 +1,26 @@
+
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+
+# Logs
+*.log
+
+# Mac system files
+.DS_Store
+
+# Generated datasets
+data/synthetic/*.csv
+data/real
+
+# Trained models and scalers
+saved_models/
+
+# Generated outputs
+outputs/
